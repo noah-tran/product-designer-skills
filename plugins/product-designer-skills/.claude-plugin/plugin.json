@@ -1,0 +1,13 @@
+{
+  "name": "product-designer-skills",
+  "displayName": "Product Designer Skills",
+  "version": "0.1.0",
+  "description": "A senior product designer's working protocol and project document system: ask-and-record, approval habits, phased work, decisions and lessons logs, plus init, critique, audit and handoff commands.",
+  "author": {
+    "name": "Nhan Tran"
+  },
+  "homepage": "https://github.com/noah-tran/product-designer-skills",
+  "repository": "https://github.com/noah-tran/product-designer-skills",
+  "license": "MIT",
+  "keywords": ["product-design", "ux", "design-system", "accessibility", "handoff", "design-docs"]
+}

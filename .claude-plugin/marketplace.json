@@ -1,0 +1,16 @@
+{
+  "name": "product-designer-skills",
+  "owner": {
+    "name": "Nhan Tran"
+  },
+  "description": "Senior product designer skills: working protocol, project documents, critique, audit and handoff.",
+  "plugins": [
+    {
+      "name": "product-designer-skills",
+      "source": "./plugins/product-designer-skills",
+      "description": "A senior product designer's working protocol and project document system, with init, critique, audit and handoff commands and a read-only design-reviewer subagent.",
+      "category": "design",
+      "tags": ["product-design", "ux", "design-system"]
+    }
+  ]
+}
