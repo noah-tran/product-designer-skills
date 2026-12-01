@@ -2,7 +2,7 @@
 
 All notable changes to this plugin. Versions follow `plugins/product-designer-skills/.claude-plugin/plugin.json`.
 
-## Unreleased
+## 0.1.1 — 2026-12-02
 
 - `init`: uses existing changelogs, decision logs and specs as pointers by default instead of creating second copies.
 - `init` and IA template: surface map for products without routes (extensions, CLIs, native apps).
