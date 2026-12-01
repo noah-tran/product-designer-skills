@@ -2,7 +2,11 @@
 
 All notable changes to this plugin. Versions follow `plugins/product-designer-skills/.claude-plugin/plugin.json`.
 
-## 0.1.0 — unreleased
+## Unreleased
+
+- README: verified skill directories for Codex and Antigravity, and how to call `init` in each agent.
+
+## 0.1.0 — 2026-12-02
 
 - Core skill `product-designer`: 12 always-on rules, document system, 12 references, 12 document templates.
 - Command skills `init`, `critique`, `audit`, `handoff`.

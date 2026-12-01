@@ -90,7 +90,12 @@ This writes one zip per skill to `dist/claude-ai/`. Upload each in the Skills se
 | Codex | `~/.agents/skills` |
 | Antigravity | `~/.gemini/config/skills` |
 
-These follow each agent's current docs and are confirmed by installing and listing the skills in the agent. If an agent version reads another directory, use `--dir` or the `PDS_CODEX_DIR` / `PDS_ANTIGRAVITY_DIR` environment variables.
+Verified on Windows with Codex CLI 0.172.0 and the Antigravity CLI (2026-12-02): after `install`, each agent listed the skills from these directories. If an agent version reads another directory, use `--dir` or the `PDS_CODEX_DIR` / `PDS_ANTIGRAVITY_DIR` environment variables.
+
+`init` is user-invoked only, so agents do not pick it up on their own and it may not appear in a model's own list of skills:
+- Codex: type `$init` (or pick it from `/skills`).
+- Antigravity: type `/init`, or find it in `/skills`.
+- Claude Code: `/product-designer-skills:init`.
 
 ## Repository layout
 
