@@ -37,7 +37,8 @@ Look for, and note the path of each finding:
 Reply with:
 
 1. **Found**: a short table of what the scan found.
-2. **Will create**: each file from the list below with one line on what it will contain; existing equivalents and whether to point to them.
+2. **Will create**: each file from the list below with one line on what it will contain.
+   **Existing equivalents**: for every standard document that already has an equivalent anywhere (a root `CHANGELOG.md`, an ADR folder, a spec, a wiki page), propose a pointer instead of a new file, per the table in Step 3.
 3. **Will add**: the line in `AGENTS.md` (create `AGENTS.md` if missing) — `Design and product context: read docs/CONTEXT.md first.`
 4. **Questions** (numbered, each with a recommended default):
    - Document language: default is the project's existing language (state which one you detected).
@@ -57,15 +58,28 @@ After approval, copy templates from `assets/` into `docs/` and fill them:
 | `CONTEXT.md` | Always | Scan results and answers; document index |
 | `PLAN.md` | Always | Current work if known, else an empty Phase 1 |
 | `DESIGN.md` | Always | Existing system, or a draft from code (Step 4) |
-| `CHANGELOG.md` | Always | First entry: this init |
+| `CHANGELOG.md` | Unless an existing changelog is used (see below) | First entry: this init |
 | `DECISIONS.md` | Always | Choices made in Step 2 answers |
 | `LESSONS.md` | Always | Header only |
 | `OPEN-QUESTIONS.md` | Always | Every unanswered question |
 | `PRD.md` | If there is content to propose, or asked | Proposed, from README and code |
-| `IA.md` | If routes or navigation exist, or asked | Proposed site map and glossary from routes and UI strings |
+| `IA.md` | If routes, screens or surfaces exist, or asked | Proposed site or surface map and glossary from routes, entry points and UI strings |
 | `RESEARCH.md`, `FLOWS.md`, `METRICS.md` | Only when asked | — |
 
-Replace template placeholders; remove rows that do not apply. Set `Last updated` to today. Keep headings and ID formats as in the templates.
+Replace template placeholders. Where a section does not fit the product (e.g. breakpoints for a browser extension), keep the heading and write `Not applicable: <reason>` instead of guessing. Set `Last updated` to today. Keep headings and ID formats as in the templates.
+
+**When an equivalent already exists** (default: point to it, never keep two copies):
+
+| Existing | Default | Alternative to offer |
+|---|---|---|
+| Root `CHANGELOG.md` (release log) | No `docs/CHANGELOG.md`; the `CONTEXT.md` index points to the root file, and design changes are logged there with a `Design:` prefix | Separate `docs/CHANGELOG.md` for design and doc changes only, if the release log has strict versioning rules the user wants to keep clean |
+| ADR folder or decision log | `DECISIONS.md` is a pointer to it; new decisions go there in its format | — |
+| UI spec or design-system doc | `DESIGN.md` holds a summary and points to it for detail | — |
+| Research folder | `CONTEXT.md` links it; `RESEARCH.md` not created | — |
+
+Record the chosen option in `DECISIONS.md`.
+
+**Products without routes** (browser extensions, CLIs, native apps, embedded widgets): build `IA.md` as a surface map — each place the product appears (host page, toolbar menu, settings page, notification, command), how the user reaches it, and what it contains.
 
 ## Step 4 — Minimal DESIGN.md when there is no design system
 
@@ -78,7 +92,7 @@ Replace template placeholders; remove rows that do not apply. Set `Last updated`
 ## Step 5 — Record and report
 
 - Write answers: choices to `DECISIONS.md`, facts to `CONTEXT.md`, remaining unknowns to `OPEN-QUESTIONS.md`.
-- Add one `CHANGELOG.md` line: `<date> — Initialised design documents (init).`
+- Add one line to the changelog in use (new or existing): `<date> — Design: initialised design documents (init).`
 - Report: files created (paths), pointers added, items marked "Proposed" that need review, open questions, and that nothing was committed.
 
 ## Running again

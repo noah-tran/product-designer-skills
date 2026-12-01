@@ -43,7 +43,7 @@ Last updated: YYYY-MM-DD
 | PRD.md | Requirements | docs/PRD.md |
 | IA.md | Structure and glossary | docs/IA.md |
 | DESIGN.md | Tokens, components, rules | docs/DESIGN.md |
-| CHANGELOG.md | Every change | docs/CHANGELOG.md |
+| CHANGELOG.md | Every change | docs/CHANGELOG.md (or the existing changelog in use, e.g. root CHANGELOG.md) |
 | DECISIONS.md | Choices made | docs/DECISIONS.md |
 | LESSONS.md | What did not work | docs/LESSONS.md |
 | OPEN-QUESTIONS.md | Undecided items | docs/OPEN-QUESTIONS.md |

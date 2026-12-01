@@ -72,6 +72,11 @@ A document may point to where the content really lives (a design-file page, a wi
 - The file keeps a summary line and the link only.
 - Read and write at the real location; never keep a second copy that can drift.
 - If the real location cannot be reached in this session, say so and give the exact text to add there.
+- Common case: the project already has a root `CHANGELOG.md` (release log). By default, log design changes there with a `Design:` prefix and do not create `docs/CHANGELOG.md`; `CONTEXT.md` records which changelog is in use.
+
+## Products without routes
+
+For browser extensions, CLIs, native apps and embedded widgets, `IA.md` maps surfaces instead of URLs: each place the product appears, how the user reaches it, and what it contains.
 
 ## File header
 
